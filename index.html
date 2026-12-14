@@ -549,8 +549,7 @@
     try {
 
       const url=SUPABASE_URL+
-        '/rest/v1/productos?select=id,nombre,descripcion,caracteristicas,precio,stock,imagenes,activo&activo=eq.true&order=creado_en.asc';
-
+        '/rest/v1/productos?select=id,nombre,descripcion,caracteristicas,precio,stock,imagenes,activo&activo=eq.true&order=creado_en.desc';
       const r=await fetch(url,{headers:headers()});
 
       if(!r.ok) throw new Error(await r.text());
